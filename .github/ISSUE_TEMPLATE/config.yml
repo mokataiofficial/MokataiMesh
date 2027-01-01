@@ -4,7 +4,7 @@ contact_links:
     url: https://mesh.mokatai.io/setup/
     about: The step-by-step setup guide. The Quickstart has troubleshooting.
   - name: Security problem
-    url: https://github.com/mokataiofficial/mokatai-mesh/security/policy
+    url: https://github.com/mokataiofficial/MokataiMesh/security/policy
     about: Please report security problems by email, not in a public issue.
   - name: Anything else
     url: mailto:support@mokatai.io
