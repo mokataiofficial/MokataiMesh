@@ -1,0 +1,158 @@
+Mokatai Mesh — End User License Agreement
+=========================================
+
+Copyright (c) 2026 Mokatai LLC. All rights reserved.
+
+IMPORTANT — READ CAREFULLY. This End User License Agreement ("Agreement") is a
+legal agreement between you, either an individual or a single entity ("You"),
+and Mokatai LLC ("Licensor") for the Mokatai Mesh software, which includes the
+coordinator, agent, desktop client, command-line tools, associated media,
+printed materials, and electronic documentation (collectively, the
+"Software").
+
+By installing, copying, or otherwise using the Software, You agree to be bound
+by the terms of this Agreement. If You do not agree, do not install or use the
+Software.
+
+1. DEFINITIONS
+
+   "Node" means a single physical or virtual machine on which any component of
+   the Software is installed.
+
+   "Mesh" means a deployment of the Software consisting of one or more
+   coordinators and the agents enrolled with them.
+
+2. LICENSE GRANT
+
+   Subject to Your compliance with this Agreement and payment of any applicable
+   fees, Licensor grants You a non-exclusive, non-transferable, revocable
+   license to install and use the Software on Nodes that You own or control,
+   for Your internal business or personal purposes.
+
+3. RESTRICTIONS
+
+   You must not:
+
+   a. sell, resell, rent, lease, lend, sublicense, distribute, or otherwise
+      make the Software available to any third party, except that You may
+      deploy it on Nodes You own or control for use by Your own personnel;
+
+   b. reverse engineer, decompile, or disassemble the Software, or attempt to
+      derive its source code, except to the extent such restriction is
+      expressly prohibited by applicable law;
+
+   c. modify, adapt, or create derivative works of the Software;
+
+   d. remove, obscure, or alter any proprietary notice, label, or copyright in
+      or on the Software;
+
+   e. use the Software to provide a commercial hosting, managed, or
+      service-bureau offering to third parties without a separate written
+      agreement with Licensor;
+
+   f. use the Software in violation of any applicable law, including export
+      control and sanctions laws, or any law governing interception or
+      monitoring of communications.
+
+4. OWNERSHIP
+
+   The Software is licensed, not sold. Licensor retains all right, title, and
+   interest in and to the Software, including all intellectual property rights.
+   No rights are granted except as expressly set out in this Agreement.
+
+5. THIRD-PARTY COMPONENTS
+
+   The Software incorporates third-party components licensed separately from
+   this Agreement. Those components, and the licenses that govern them, are
+   listed in the THIRD-PARTY-NOTICES file distributed with the Software.
+
+   For clarity: those third-party licenses apply ONLY to the components they
+   name. They confer no rights in the Software as a whole, and no third-party
+   licensor is the owner of, a party to, or an endorser of the Software.
+
+   The Software bundles the Wintun driver (wintun.dll), which is copyright
+   WireGuard LLC and redistributed unmodified under the terms reproduced in
+   THIRD-PARTY-NOTICES. WireGuard LLC neither owns nor endorses the Software.
+   "WireGuard" is a registered trademark of Jason A. Donenfeld; it is used in
+   Licensor's documentation only to describe the protocol the Software
+   implements, and does not indicate any affiliation or endorsement.
+
+6. UPDATES
+
+   The Software includes a self-update mechanism that may download and install
+   updates from an endpoint You configure. Updates are provided under this
+   Agreement unless accompanied by separate terms. You are responsible for the
+   configuration and security of any update endpoint You designate.
+
+7. DATA
+
+   The Software is self-hosted. Licensor does not operate the Mesh on Your
+   behalf and does not receive Your Mesh traffic, peer keys, peer data, or
+   coordinator configuration.
+
+   Two exceptions apply. First, where You expressly transmit information to
+   Licensor (for example, when submitting a support request). Second, the
+   self-update mechanism in section 6 requests a release manifest over the
+   network; where that endpoint is one operated by Licensor (the default), the
+   request and its ordinary network metadata — including Your IP address, the
+   installed version, and the platform — are received by Licensor and its
+   hosting and content-delivery providers. You may point the update endpoint at
+   infrastructure You control, or disable in-place updates entirely, in which
+   case no such request is made.
+
+8. TERM AND TERMINATION
+
+   This Agreement is effective until terminated. It terminates automatically
+   if You breach any of its terms. On termination You must cease all use of the
+   Software and remove it from all Nodes. Sections 3, 4, 9, 10, and 11 survive
+   termination.
+
+9. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTY OF ANY KIND. TO THE
+   MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR DISCLAIMS ALL
+   WARRANTIES, EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+   NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+   ERROR-FREE OR OPERATE WITHOUT INTERRUPTION.
+
+   THE SOFTWARE IS NETWORKING SOFTWARE. YOU ARE SOLELY RESPONSIBLE FOR
+   DETERMINING ITS SUITABILITY FOR YOUR ENVIRONMENT AND FOR ANY SECURITY,
+   AVAILABILITY, OR REGULATORY REQUIREMENTS THAT APPLY TO YOUR USE.
+
+10. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL LICENSOR
+   BE LIABLE FOR ANY LOST PROFITS, LOST REVENUE, LOST OR CORRUPTED DATA, LOSS
+   OF USE, BUSINESS INTERRUPTION, OR FOR ANY INDIRECT, SPECIAL, INCIDENTAL,
+   CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO THE
+   SOFTWARE, HOWEVER CAUSED AND REGARDLESS OF THE THEORY OF LIABILITY, EVEN IF
+   ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+   LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS
+   AGREEMENT WILL NOT EXCEED THE AMOUNTS PAID BY YOU TO LICENSOR FOR THE
+   SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE
+   CLAIM, OR ONE HUNDRED UNITED STATES DOLLARS (USD $100), WHICHEVER IS
+   GREATER.
+
+   Some jurisdictions do not allow the exclusion or limitation of certain
+   warranties or liabilities, so some of the above may not apply to You.
+
+11. GOVERNING LAW
+
+   This Agreement is governed by the laws of the State of Washington, United
+   States, without regard to its conflict-of-law rules. The state and federal
+   courts located in King County, Washington will have exclusive jurisdiction
+   over any dispute arising out of this Agreement, and each party consents to
+   the personal jurisdiction of those courts.
+
+12. ENTIRE AGREEMENT
+
+   This Agreement constitutes the entire agreement between the parties
+   regarding the Software and supersedes all prior understandings. If any
+   provision is held unenforceable, the remaining provisions remain in full
+   force.
+
+13. CONTACT
+
+   Mokatai LLC — support@mokatai.io — https://mokatai.io
