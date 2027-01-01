@@ -19,10 +19,14 @@ telemetry in the software.
 
 ## What this repository is
 
-Mokatai Mesh is **closed source**. This repository holds no source code. It
-is the public place to:
+Mokatai Mesh is **closed source**, so this repository holds no source code.
+It is here so the project has a public home. Suggestions are always welcome:
+if something should work differently, say so in the [issues](../../issues)
+and it will be read.
 
-- **report a bug or ask for a feature**, in the [issues](../../issues);
+It is the public place to:
+
+- **report a bug or ask for a change**, in the [issues](../../issues);
 - **read what each version changed**, in the [changelog](CHANGELOG.md);
 - **read the licence** ([LICENSE](LICENSE)) and the notices for the
   open-source components the software bundles
@@ -75,6 +79,38 @@ for every platform are on the
 | Device | x86-64, 64-bit ARM, 32-bit ARM | yes | yes | through the WireGuard app |
 
 A Raspberry Pi 3, 4, 5 or Zero 2 W can be the coordinator.
+
+## The work so far
+
+The code is private, but the work behind it is not a secret. As of v0.30.0,
+the first open beta:
+
+| | |
+|---|---|
+| First commit | 21 April 2026 |
+| Commits | more than 1,100 |
+| Tagged versions | 31, from v0.14.4 (30 April 2026) to v0.30.0 (31 December 2026) |
+| Program code | about 65,000 lines of Go, plus the admin page and apps |
+| Tests | about 78,000 lines, 1,755 test functions |
+
+<details>
+<summary>Every tagged version, by month</summary>
+
+| Month | Versions |
+|---|---|
+| April 2026 | v0.14.4, v0.15.0 |
+| May 2026 | v0.15.1, v0.16.0 to v0.16.5, v0.17.0 to v0.17.5 |
+| June 2026 | v0.20.0, v0.20.1 |
+| July 2026 | v0.20.2 to v0.20.8, v0.21.0, v0.21.1, v0.22.0 |
+| August 2026 | v0.22.1 |
+| September 2026 | v0.22.2 |
+| December 2026 | v0.22.3, v0.30.0 |
+
+v0.22.4 to v0.22.8 went to testers only; their changes are in v0.30.0.
+
+</details>
+
+What each version changed is in the [changelog](CHANGELOG.md).
 
 ## Reporting a bug
 
