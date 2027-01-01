@@ -8,7 +8,7 @@ A self-hosted mesh VPN: a private network you run yourself that links all
 your devices, wherever they are. Built on WireGuard. No account, and no
 telemetry in the software.
 
-**[Website](https://mesh.mokatai.io)** ·
+**[mesh.mokatai.io](https://mesh.mokatai.io)** ·
 **[Download](https://mesh.mokatai.io/download/)** ·
 **[Setup guide](https://mesh.mokatai.io/setup/)** ·
 **[Quickstart](https://mesh.mokatai.io/quickstart/)** ·
@@ -135,5 +135,7 @@ Mokatai Mesh is proprietary software from Mokatai LLC, under the agreement in
 [mesh.mokatai.io/license](https://mesh.mokatai.io/license/)). The licences in
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) apply only to the bundled
 components they name.
+
+Mokatai Mesh is a [Mokatai](https://mokatai.io) product.
 
 WireGuard is a registered trademark of Jason A. Donenfeld.
